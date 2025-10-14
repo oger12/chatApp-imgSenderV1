@@ -11,24 +11,42 @@
 </head>
 <body>
   <main>
-  <h1>Image Sharing App</h1>
-
-   <ul id="chatList"></ul>
-  <form id="chatForm">
-    <input id="chatInput" type="text" placeholder="Your message..." required />
-    <button type="submit">Send</button>
-  </form>
-
-
-  <form id="uploadForm">
-      <input type="file" name="image" accept="image/*" />
-      <button type="submit">Upload</button>
+    <form class="form-join">
+      <select id="s.n" name="s.n" onchange="blank()"required>
+                    <option value="def" id="op0">---</option>
+                    <option value="бел" id="op1">бел</option>
+                    <option value="инф.т"id="op2">инф.т</option>
+                    <option value="лит" id="op3">лит</option>
+                    <option value="мат" id="op4">мат</option>
+                    <option value="нем" id="op5">нем</option>
+                    <option value="фил" id="op6">фил</option>
+                    <option value="биол" id="op7">биол</option>
+                    <option value="гео" id="op8">гео</option>
+                    <option value="ист" id="op9">ист</option>
+                    <option value="физ" id="op10">физ</option>
+                    <option value="хим" id="op11">хим</option>
+                    <option value="анг" id="op12">анг</option>
+      </select>
+      <input type="number" id="lessonStart"    min="1" max="100" value="1" required>
+      <input type="number" id="lessonEnd"    min="2" max="100" required>
+      <button type="submit">aplly</button>
     </form>
 
-  <div id="gallery"></div>
+    <!-- Чат -->
+    <ul class="chat-display">
+      <div id="gallery"></div>
+      <ul id="chatList"></ul>
+    </ul>
 
+      <form id="chatForm">
+        <input id="chatInput" type="text" placeholder="Your message..." required />
+        <button type="submit">Send</button>
+      </form>
 
-  
-   </main>
+      <form id="uploadForm">
+          <input type="file" name="image" accept="image/*" />
+          <button type="submit">Upload</button>
+        </form>
+  </main>
 </body>
 </html>
